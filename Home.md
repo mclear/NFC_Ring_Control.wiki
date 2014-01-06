@@ -1,2 +1,2 @@
-Q&A
-How do I add a bitcoin address? This functionality is not implemented
+# Q&A
+Q. How do I add a bitcoin address? A. This functionality is not implemented
