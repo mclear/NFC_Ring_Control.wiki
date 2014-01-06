@@ -1,1 +1,2 @@
-Welcome to the NFC_Ring_Control wiki!
+Q&A
+How do I add a bitcoin address? This functionality is not implemented
